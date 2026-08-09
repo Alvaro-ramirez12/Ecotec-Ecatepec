@@ -1,0 +1,32 @@
+name: ecotec_ecatepec
+description: Aplicación móvil para localizar centros de reciclaje en Ecatepec de Morelos.
+publish_to: 'none'
+ 
+version: 1.0.0+1
+ 
+environment:
+  sdk: ^3.12.0
+ 
+dependencies:
+  flutter:
+    sdk: flutter
+ 
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.8.0
+  flutter_animate: ^4.5.2
+  google_maps_flutter: ^2.12.3
+  geolocator: ^14.0.2
+  url_launcher: ^6.3.2
+ 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+ 
+  flutter_lints: ^6.0.0
+ 
+flutter:
+  uses-material-design: true
+ 
+  assets:
+    - assets/images/
