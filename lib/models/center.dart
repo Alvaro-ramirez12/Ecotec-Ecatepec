@@ -1,17 +1,69 @@
-class Center {
-  final String name;
-  final String address;
-  final String schedule;
-  final double latitude;
-  final double longitude;
-  final List<String> waste;
- 
-  Center({
-    required this.name,
-    required this.address,
-    required this.schedule,
-    required this.latitude,
-    required this.longitude,
-    required this.waste,
-  });
+enum CenterType {
+  metals,
+  recycling,
+  cardboard,
+  electronicWaste,
+  collectionPoint,
+  
 }
+ 
+class RecyclingCenter {
+
+  final String id;
+
+  final String name;
+
+  final String area;
+
+  final CenterType type;
+ 
+  final String mapsUrl;
+
+  final String schedule;
+
+  final String phone;
+ 
+  final bool? acceptsElectronicWaste;
+
+  final List<String> acceptedWaste;
+ 
+  final bool locationVerified;
+
+  final bool electronicWasteVerified;
+ 
+  final String verificationMethod;
+
+  final String notes;
+ 
+  const RecyclingCenter({
+
+    required this.id,
+
+    required this.name,
+
+    required this.area,
+
+    required this.type,
+
+    required this.mapsUrl,
+
+    required this.schedule,
+
+    required this.phone,
+
+    required this.acceptsElectronicWaste,
+
+    required this.acceptedWaste,
+
+    required this.locationVerified,
+
+    required this.electronicWasteVerified,
+
+    required this.verificationMethod,
+
+    required this.notes,
+
+  });
+
+}
+ 
